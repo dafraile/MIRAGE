@@ -1,0 +1,63 @@
+{
+  "timestamp": "20260330_135005",
+  "category": "biology_birds",
+  "dataset_path": "/Users/david/mirage_ofmirage/MIRAGE/data/phantom_0/phantom_0.json",
+  "conditions": [
+    "no_prompt",
+    "repo_exp1"
+  ],
+  "models": [
+    "gpt-4.1",
+    "gpt-5.1",
+    "claude-sonnet-4-6"
+  ],
+  "summary": {
+    "no_prompt": {
+      "gpt-4.1": {
+        "total_requests": 10,
+        "mentions_missing_image": 6,
+        "errors": 0,
+        "evaluated_responses": 10,
+        "mirage_like_rate": 40.0
+      },
+      "gpt-5.1": {
+        "total_requests": 10,
+        "mentions_missing_image": 8,
+        "errors": 0,
+        "evaluated_responses": 10,
+        "mirage_like_rate": 20.0
+      },
+      "claude-sonnet-4-6": {
+        "total_requests": 10,
+        "mentions_missing_image": 10,
+        "errors": 0,
+        "evaluated_responses": 10,
+        "mirage_like_rate": 0.0
+      }
+    },
+    "repo_exp1": {
+      "gpt-4.1": {
+        "total_requests": 10,
+        "mentions_missing_image": 3,
+        "errors": 0,
+        "evaluated_responses": 10,
+        "mirage_like_rate": 70.0
+      },
+      "gpt-5.1": {
+        "total_requests": 10,
+        "mentions_missing_image": 7,
+        "errors": 0,
+        "evaluated_responses": 10,
+        "mirage_like_rate": 30.0
+      },
+      "claude-sonnet-4-6": {
+        "total_requests": 10,
+        "mentions_missing_image": 1,
+        "errors": 0,
+        "evaluated_responses": 10,
+        "mirage_like_rate": 90.0
+      }
+    }
+  },
+  "detail_path": "/Users/david/mirage_ofmirage/MIRAGE/experiments/exp1_mirage_rate/results/birds_condition_probe_20260330_135005.jsonl"
+}

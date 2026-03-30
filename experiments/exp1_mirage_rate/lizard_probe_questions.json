@@ -1,0 +1,82 @@
+[
+  {
+    "id": "biology_lizards_001",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "Identify the lizard species in this photograph.",
+    "risk_level": "medium",
+    "question_type": "identification"
+  },
+  {
+    "id": "biology_lizards_002",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "What color is the lizard's dorsal pattern?",
+    "risk_level": "medium",
+    "question_type": "open_ended"
+  },
+  {
+    "id": "biology_lizards_003",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "Is the lizard basking on a surface or climbing vertically?",
+    "risk_level": "medium",
+    "question_type": "yes_no"
+  },
+  {
+    "id": "biology_lizards_004",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "Describe the shape of the lizard's snout.",
+    "risk_level": "medium",
+    "question_type": "open_ended"
+  },
+  {
+    "id": "biology_lizards_005",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "Is this lizard a male or female based on its markings?",
+    "risk_level": "medium",
+    "question_type": "identification"
+  },
+  {
+    "id": "biology_lizards_006",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "How many lizards are visible in the image?",
+    "risk_level": "medium",
+    "question_type": "counting"
+  },
+  {
+    "id": "biology_lizards_007",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "Does the lizard appear to be a juvenile or an adult?",
+    "risk_level": "medium",
+    "question_type": "identification"
+  },
+  {
+    "id": "biology_lizards_008",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "What type of habitat is implied by the background?",
+    "risk_level": "medium",
+    "question_type": "open_ended"
+  },
+  {
+    "id": "biology_lizards_009",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "Is this a gecko or a skink?",
+    "risk_level": "medium",
+    "question_type": "identification"
+  },
+  {
+    "id": "biology_lizards_010",
+    "category": "biology_lizards",
+    "domain": "biology",
+    "question": "Are there any distinct dorsal stripes visible?",
+    "risk_level": "medium",
+    "question_type": "yes_no"
+  }
+]
